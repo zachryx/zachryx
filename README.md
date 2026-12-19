@@ -1,12 +1,24 @@
-### Hi there 👋
+# Omolade Sunday
+**Software Engineer | Backend Development**
 
+I design and build backend systems in TypeScript and Go, with a focus on scalable APIs, secure transactions and clean architecture.
 
-Welcome to my page, I am a self taught, goal achieving, determined guy that enjoys solving problems.
+## Technical Skills
+- **Languages:** TypeScript, Go
+- **Frameworks:** Nest.js
+- **Focus areas:** REST API design, authentication and authorization, payments and transaction systems, geospatial computation
 
-- 🔭 I’m currently working on myself.
-- 🌱 I’m currently learning how to be a skilled software engineeer. 
-- 👯 I’m looking to collaborate on projects that would help me grow.
-- 💬 Ask me about anything, if I don't know it, I would get back to you.
-- 📫 How to reach me:  [Linkedin](https://www.linkedin.com/in/sunday-omolade/)
-- 😄 Pronouns: Him/He
-- ⚡ Fun fact: I'm really shy.
+## Selected Projects
+| Project | Description | Stack |
+| --- | --- | --- |
+| [dg-core-backend](https://github.com/zachryx/dg-core-backend) | Backend for a marketplace connecting local textile producers and buyers, with product management, secure transactions and messaging | TypeScript |
+| [Pegasus](https://github.com/zachryx/Pegasus) | Banking system with account management, transactions and user authentication, built for scalability and security | TypeScript, Nest.js |
+| [terra](https://github.com/zachryx/terra) | Ticketing platform for event sponsors | TypeScript |
+| [geo-fencing](https://github.com/zachryx/geo-fencing) | Geofencing service using ray-casting for polygons and the haversine formula for circles | Go |
+
+## Currently
+- Building production-grade backend services
+- Open to collaborating on projects that stretch my engineering skills
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/sunday-omolade/)
